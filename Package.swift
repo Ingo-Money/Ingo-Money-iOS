@@ -7,8 +7,8 @@
 import PackageDescription
 
 // Version and the matching GitHub Releases download base are set for each release.
-let v = "7.4.1"
-let base = "https://github.com/Ingo-Money/Ingo-Money-iOS/releases/download/7.4.1"
+let v = "7.5.0"
+let base = "https://github.com/Ingo-Money/Ingo-Money-iOS/releases/download/7.5.0"
 
 // FraudForce is a vendored third-party binary (TransUnion / iovation) with its own release lineage, so
 // its asset is published under its OWN version (e.g. 5.9.0), not the SDK release version `v`. Kept as a
@@ -42,11 +42,11 @@ let package = Package(
     ],
     targets: [
         // Ingo binary frameworks — checksum-verified GitHub Release assets, downloaded anonymously.
-        .binaryTarget(name: "IngoSharedSdk", url: "\(base)/IngoSharedSdk-\(v).xcframework.zip", checksum: "11374324aedba821f439a8ef42aa7717ab1c8cdfaca5d6690df00ec0ff33c8ef"),
-        .binaryTarget(name: "IngoCoreUx",    url: "\(base)/IngoCoreUx-\(v).xcframework.zip",    checksum: "1f3cadc5687203b8776354bfd2711472ef6d2e5f73472e64d09c7f5857b73ca5"),
-        .binaryTarget(name: "IngoSdkUx",     url: "\(base)/IngoSdkUx-\(v).xcframework.zip",     checksum: "5c577315e4599b76ada1115a65e814bb69f54c74893cc6fadfeb1a1c57014308"),
-        .binaryTarget(name: "IngoSdk",       url: "\(base)/IngoSdk-\(v).xcframework.zip",       checksum: "ac4174897314ceb4146daace6decf2d03ea7718dbb7886085e3cf8544f3eaf5a"),
-        .binaryTarget(name: "FraudForce",    url: "\(base)/FraudForce-\(fraudForceVersion).xcframework.zip", checksum: "5e15b7165536948864aefacc50c2ddb850c2869a7a544f5cf645f4f45c1f9f4e"),
+        .binaryTarget(name: "IngoSharedSdk", url: "\(base)/IngoSharedSdk-\(v).xcframework.zip", checksum: "50ff622ad9556aea909f269ca2855d4baf9fe81ff5db0df05f595773ef60106d"),
+        .binaryTarget(name: "IngoCoreUx",    url: "\(base)/IngoCoreUx-\(v).xcframework.zip",    checksum: "842ef9a4f5f34c7ddc692aad0b77f1c2db42fece5b105a538ce78b78c262ac45"),
+        .binaryTarget(name: "IngoSdkUx",     url: "\(base)/IngoSdkUx-\(v).xcframework.zip",     checksum: "74028207a9c676895d1673958c589a3a274965f965fe99f638374b75662e527b"),
+        .binaryTarget(name: "IngoSdk",       url: "\(base)/IngoSdk-\(v).xcframework.zip",       checksum: "197e1b34f1b393cb3901b7c95354e9b30fd72eb4cf3e9a79e4996d0fe878d529"),
+        .binaryTarget(name: "FraudForce",    url: "\(base)/FraudForce-\(fraudForceVersion).xcframework.zip", checksum: "6a5731d51d533a9f896c3f99f56c4a3f81d84c199963af9e11838a82ea520b0b"),
 
         // Links MiSnap alongside the Ingo binaries (a binary target can't declare dependencies of its
         // own). You never import this module directly — `import IngoSdk`.

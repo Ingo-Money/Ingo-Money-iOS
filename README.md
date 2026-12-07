@@ -21,7 +21,8 @@ The official Swift package for the Ingo Money iOS SDK — Ingo's mobile check-ca
 
 ## Installation
 
-In Xcode, **File ▸ Add Package Dependencies…** and enter:
+In Xcode, **File ▸ Add Package Dependencies…**, enter the URL below and choose **Up to Next Minor
+Version**:
 
 ```
 https://github.com/Ingo-Money/Ingo-Money-iOS
@@ -30,7 +31,7 @@ https://github.com/Ingo-Money/Ingo-Money-iOS
 Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Ingo-Money/Ingo-Money-iOS.git", from: "7.4.1"),
+.package(url: "https://github.com/Ingo-Money/Ingo-Money-iOS.git", .upToNextMinor(from: "7.5.0")),
 ```
 
 Then add the **`IngoMoneySDK`** product to your app target.
